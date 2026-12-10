@@ -30,6 +30,7 @@
 #define USE_GYRO
 #define USE_GYRO_SPI_ICM42688P
 #define USE_ACC_SPI_ICM42688P
+#define USE_ACCGYRO_LSM6DSO
 #define USE_SDCARD
 #define USE_MAX7456
 #define USE_BARO
