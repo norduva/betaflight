@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** Elarion's Betaflight work, its `*-elarion` branches, targets (`ELARIONF405`, `ELARIONH743`) and releases now live in **[elarion-io/betaflight](https://github.com/elarion-io/betaflight)**. This fork is no longer updated; open issues and pull requests there. For upstream Betaflight, see [betaflight/betaflight](https://github.com/betaflight/betaflight).
+
 ![Betaflight](https://raw.githubusercontent.com/betaflight/.github/main/profile/images/bf_logo.svg#gh-light-mode-only)
 ![Betaflight](https://raw.githubusercontent.com/betaflight/.github/main/profile/images/bf_logo_dark.svg#gh-dark-mode-only)
 
